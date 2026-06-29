@@ -1,11 +1,11 @@
 version: '3'
 
 services:
-  active-mq-custom:
-    image: rmohr/activemq:5.14.2-alpine
+  ubuntu-24-04:
+    image: tdchien1982/k8s:ubuntu-24-04-v1
     restart: always
     ports:
-      - 61616:61616
+      - 22:22
       - 8161:8161
     networks:
       - common-network
